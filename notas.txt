@@ -1,1 +1,1 @@
-Estoy aprendiendo Git con la versión b.
+Estoy aprendiendo Git con las versiones B y C.
